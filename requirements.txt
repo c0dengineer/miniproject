@@ -1,0 +1,6 @@
+sacrebleu>=2.4.0
+unbabel-comet>=2.2.0     # real COMET scoring -- downloads a checkpoint on first use
+bert-score>=0.3.13       # real BERTScore -- downloads a model on first use
+setuptools<81            # for compatibility with unbabel-comet 2.2.0
+python-dotenv>=1.0.0     # loads local .env configuration
+# anthropic / openai / etc.  # whichever LLM backend the team picks for generation
